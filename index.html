@@ -1,545 +1,1016 @@
 <!DOCTYPE html>
-<html lang="en">
-
-
-<meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<html lang="km" class="scroll-smooth">
 <head>
-			<meta name="robots" content="noindex, nofollow">
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
-<link rel="dns-prefetch" href="https://cdnjs.cloudflare.com/">
-  <title>Sabaycode</title>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ទេសចរណ៍កម្ពុជា | ព្រះរាជាណាចក្រអច្ឆរិយៈ</title>
+    
+    <!-- Google Fonts: Kantumruy Pro & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-  <link href="https://fonts.googleapis.com/css?family=B612+Mono|Cabin:400,700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;">
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Kantumruy Pro"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        khmer: {
+                            navy: '#0B192C',      // ខៀវចាស់
+                            royal: '#1E3E62',     // ខៀវរាជវង្ស
+                            gold: '#D4AF37',      // មាស
+                            goldLight: '#F3E5AB', // មាសខ្ចី
+                            goldDark: '#AA8222',  // មាសចាស់
+                            cream: '#FAF9F6',     // សស្រទន់
+                        }
+                    }
+                }
+            }
+        }
+    </script>
 
-  <link rel="stylesheet" href="bootstrap.min.css">
-  <link rel="stylesheet" href="jquery-ui.css">
-  <link rel="stylesheet" href="min.css">
-  <link rel="stylesheet" href="style.css">
-
-  
+    <style>
+        /* Custom Scrollbar & Subtle Khmer Pattern Overlay */
+        body {
+            font-family: 'Kantumruy Pro', sans-serif;
+            background-color: #FAF9F6;
+            color: #1E293B;
+        }
+        .kbach-border {
+            background-image: radial-gradient(#D4AF37 1px, transparent 1px);
+            background-size: 16px 16px;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(11, 25, 44, 0.72), rgba(11, 25, 44, 0.55), rgba(11, 25, 44, 0.88));
+        }
+        .card-hover {
+            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 25px -5px rgba(11, 25, 44, 0.12), 0 8px 10px -6px rgba(212, 175, 55, 0.15);
+        }
+    </style>
 </head>
+<body class="antialiased selection:bg-khmer-gold selection:text-khmer-navy">
 
-<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-
-  <div class="site-wrap">
-
-    <div class="site-mobile-menu site-navbar-target">
-      <div class="site-mobile-menu-header">
-        <div class="site-mobile-menu-close mt-3">
-          <span class="icon-close2 js-menu-toggle"></span>
-        </div>
-      </div>
-      <div class="site-mobile-menu-body"></div>
-    </div>
-    <div class="header-top"​​ style="background-color: rgb(242, 245, 245);">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-12 col-lg-6 d-flex">
-            <a href="https://preview.colorlib.com/theme/meranda/index.html" class="site-logo">
-              Sabaycode
-            </a>
-
-            <a href="#" class="ml-auto d-inline-block d-lg-none site-menu-toggle js-menu-toggle text-black"><span
-                class="icon-menu h3"></span></a>
-
-          </div>
-          <div class="col-12 col-lg-6 ml-auto d-flex">
-            <div class="ml-md-auto top-social d-none d-lg-inline-block">
-              <a href="#" class="d-inline-block p-3"><span class="fab fa-facebook"></span></a>
-                <a href="#" class="d-inline-block p-3"><span class="fab fa-twitter"></span></a>
-                <a href="#" class="d-inline-block p-3"><span class="fab fa-instagram"></span></a>
-            </div>
-            <form action="#" class="search-form d-inline-block">
-
-              <div class="d-flex">
-                <input type="email" class="form-control" placeholder="Search...">
-                <button type="submit" class="btn btn-secondary" ><span class="fa-solid fa-magnifying-glass"></span></button>
-              </div>
-            </form>
-
-            
-          </div>
-          <div class="col-6 d-block d-lg-none text-right">
-            
-          </div>
-        </div>
-      </div>
-
-      <div class="site-navbar py-2 js-sticky-header site-navbar-target d-none pl-0 d-lg-block" role="banner">
-
-      <div class="container">
-        <div class="d-flex align-items-center">
-          <b>
-          <div class="mr-auto" style="font-family: khmer; letter-spacing: 0.5px; text-transform: uppercase; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);">
-            <nav class="site-navigation position-relative text-right" role="navigation">
-              <ul class="site-menu main-menu js-clone-nav mr-auto d-none pl-0 d-lg-block">
-                <li class="active">
-                  <a href="index.html" class="nav-link text-left">ទំព័រដើម</a>
-                </li>
-                
-                <li>
-                    <a href="lesson.html" class="nav-link text-left">មេរៀន</a>
-                </li>
-                <li><a href="read.html" class="nav-link text-left">អត្ថបទ</a></li>
-                <li>
-                  <a href="#" class="nav-link text-left">គម្រោង</a>
-                </li>
-                <li><a href="#" class="nav-link text-left">អំពីយើង</a></li>
-              </ul>                                                                                                                                                                                                                                                                                         
-            </nav>
-          </div></b>        
-        </div>
-      </div>
-
-    </div>
-    
-    </div>
-
-    <div class="site-section py-0">
-      <div class="owl-carousel hero-slide owl-style">
-
-        <div class="site-section">
-          <div class="container">
-            <div class="half-post-entry d-block d-lg-flex bg-light">
-              <div class="img-bg" style="background-image: url('cover.jpg')"></div>
-              <div class="contents">
-                <span class="caption"​ style="font-family: khmer; font-size: 14px;"><b></b>ខ្ញុំយល់ឃើញថា "</b></span>
-                <i><p style="font-family: khmer; font-size: 18px;"><a href="">កើតមកក្រមិនមែនជាកំហុសរបស់អ្នកទេ តែការមិនខិតខំរកភាពមានបានទើបជាកំហុសរបស់មនុស្ស ។</a></p></i>
-               
-                <p class="mb-3"​ style="font-family: khmer;">ការសិក្សាបច្ចេកវិទ្យា គឺជាគន្លឹះសំខាន់ក្នុងការបង្កើតជំនាញសម្រាប់ជីវិត និងការងារនៅសតវត្សរ៍ទី២១។
-                បច្ចេកវិទ្យាឌីជីថល ធ្វើឲ្យការរៀនក្លាយជាការងាយស្រួល និងមានប្រសិទ្ធភាពកាន់តែខ្ពស់។
-                សិស្សដែលមានចំណេះដឹងផ្នែក STEM អាចប្រើប្រាស់បច្ចេកវិទ្យាដើម្បីដោះស្រាយបញ្ហាជាក់ស្តែងក្នុងសង្គម។
-                ការយល់ដឹងអំពីបច្ចេកវិទ្យា ជួយបង្កើតទស្សនៈទូលំទូលាយ និងច្នៃប្រឌិតក្នុងការបង្កើតអនាគត។
-          
-                </p>
-                
-                <div class="post-meta">
-                  <span class="d-block"​ ​ style="font-family: khmer;"><a href="#">ថ្ងៃបង្ហោះ</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="site-section">
-          <div class="container">
-            <div class="half-post-entry d-block d-lg-flex bg-light">
-              <div class="img-bg" style="background-image: url('image3.jpg')"></div>
-              <div class="contents">
-                 <span class="caption"​ style="font-family: khmer; font-size: 14px;"><b></b>ខ្ញុំយល់ឃើញថា "</b></span>
-                <i><p style="font-family: khmer; font-size: 18px;"><a href="">«ជ្រើសរើសការអភិវឌ្ឍន៍ខ្លួនដោយភាពស្ងប់ស្ងាត ល្អប្រសើជាងការប្រកួតប្រជែងស្លាប់រស់»</a></p></i>
-                <p class="mb-3" style="font-family: khmer;">ភាពតស៊ូ គឺជាគន្លឹះសំខាន់ក្នុងការរស់នៅ និងការងាររបស់មនុស្ស។
-                មនុស្សដែលមានភាពតស៊ូ អាចឆ្លងកាត់ឧបសគ្គ និងបញ្ហាដ៏ពិបាកដោយមិនងាយបោះបង់។
-                ភាពតស៊ូ ជួយបង្កើតទំនុកចិត្ត និងកម្លាំងផ្ទៃក្នុងសម្រាប់ការបន្តដំណើរទៅមុខ។
-                ក្នុងការសិក្សា ភាពតស៊ូជួយអោយសិស្សអាចឈ្នះលើការលំបាក និងសម្រេចបានជោគជ័យ។
-                ក្នុងជីវិតប្រចាំថ្ងៃ ភាពតស៊ូជួយអោយមនុស្សមានអត់ធ្មត់ និងសមត្ថភាពក្នុងការទប់ទល់នឹងការប្រែប្រួល។
-               </p>
-                
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">ថ្ងៃបង្ហោះ</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="site-section">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-8">
-            <div class="row">
-              <div class="col-12">
-                <div class="section-title">
-                  <h2​  style="font-family: khmer;">រូបភាពសកម្មភាព</h2>
-                </div>
-              </div>
-            </div>
-            <div class="row">
-              <div class="col-md-6">
-                <div class="post-entry-1">
-                  <a href="#"><img src="image4.jpg" alt="Image" class="img-fluid" fetchpriority="high" decoding="sync"></a>
-                  <h2 style="font-family: khmer;"><a href="#">សកម្មភាពចុះបណ្ដុះបណ្ដាលកូដ</a></h2>
-                  <p style="font-family: khmer;">ការបណ្ដុះបណ្ដាលជំនាញកូដនៅវិទ្យាល បច្ចេកទេសក្រុងព្រះសីហនុ ទៅលើជំនាញសរសេរកូដសម្រាប់រ៉ូបូតនិង.. </p>
-                  <div class="post-meta">
-                    <span class="d-block"><a href="#">Sileuk</a> in <a href="#">News</a></span>
-                    <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="post-entry-2 d-flex bg-light">
-                  <div class="thumbnail" style="background-image: url('image5.jpg')"></div>
-                  <div class="contents">
-
-                    <h2><a href="#" style="font-family: khmer;">សកម្មភាពដាក់បង្ហាញស្នាដៃបច្ចេកវិទ្យា STEAM</a></h2>
-                    <div class="post-meta">
-                     <span class="d-block"><a href="#">Sileuk</a> in <a href="#">News</a></span>
-                      <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
+    <!-- 1. របារម៉ឺនុយ (Navigation Bar) -->
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-khmer-navy/95 backdrop-blur-md border-b border-khmer-gold/20 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- ឡូហ្គោ -->
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-khmer-gold to-khmer-goldDark flex items-center justify-center text-khmer-navy shadow-md group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-gopuram text-xl"></i>
                     </div>
-                  </div>
-                </div>
-
-                <div class="post-entry-2 d-flex">
-                  <div class="thumbnail" style="background-image: url('image6.jpg')"></div>
-                  <div class="contents">
-                    <h2><a href="#" style="font-family: khmer;">ការទទួលបានលិខិតសរសើរទៅលើស្នាដៃនិងការចូលរួម</a></h2>
-                    <div class="post-meta">
-                      <span class="d-block"><a href="#">Sileuk</a> in <a href="#">News</a></span>
-                      <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
+                    <div>
+                        <span class="block text-lg sm:text-xl font-bold tracking-wide text-white" data-i18n="brandName">ទេសចរណ៍កម្ពុជា</span>
+                        <span class="block text-[11px] text-khmer-gold uppercase tracking-widest" data-i18n="brandSub">Kingdom of Wonder</span>
                     </div>
-                  </div>
+                </a>
+
+                <!-- តំណភ្ជាប់ម៉ឺនុយ (Desktop) -->
+                <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium">
+                    <a href="#home" class="text-white hover:text-khmer-gold transition-colors py-2" data-i18n="navHome">ទំព័រដើម</a>
+                    <a href="#destinations" class="text-slate-200 hover:text-khmer-gold transition-colors py-2" data-i18n="navDest">តំបន់ទេសចរណ៍</a>
+                    <a href="#culture" class="text-slate-200 hover:text-khmer-gold transition-colors py-2" data-i18n="navCulture">វប្បធម៌ និងម្ហូបអាហារ</a>
+                    <a href="#planner" class="text-slate-200 hover:text-khmer-gold transition-colors py-2" data-i18n="navPlanner">គម្រោងដំណើរកម្សាន្ត</a>
+                    <a href="#contact" class="text-slate-200 hover:text-khmer-gold transition-colors py-2" data-i18n="navContact">ទំនាក់ទំនង</a>
+                </nav>
+
+                <!-- ប៊ូតុងស្វែងរក និងប្តូរភាសា -->
+                <div class="hidden sm:flex items-center space-x-3">
+                    <a href="#destinations" class="p-2.5 rounded-xl bg-white/10 hover:bg-khmer-gold hover:text-khmer-navy transition-colors" title="ស្វែងរក">
+                        <i class="fa-solid fa-magnifying-glass text-sm"></i>
+                    </a>
+                    <button id="langToggle" onclick="toggleLanguage()" class="flex items-center space-x-2 px-3.5 py-2 rounded-xl border border-khmer-gold/50 bg-khmer-royal/50 hover:bg-khmer-gold hover:text-khmer-navy text-xs font-semibold transition-all cursor-pointer">
+                        <i class="fa-solid fa-globe text-khmer-gold group-hover:text-khmer-navy"></i>
+                        <span id="langLabel">ខ្មែរ / EN</span>
+                    </button>
                 </div>
 
-                <div class="post-entry-2 d-flex">
-                  <div class="thumbnail" style="background-image: url('image7.jpg')"></div>
-                  <div class="contents">
-                    <h2><a href="#" style="font-family: khmer;">ការធ្វើបទបង្ហាញពីភាពច្នៃប្រឌិតលើជំនាញឌីជីថល</a></h2>
-                    <div class="post-meta">
-                      <span class="d-block"><a href="#">Sileuk</a> in <a href="#">News</a></span>
-                      <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                    </div>
-                  </div>
+                <!-- ប៊ូតុងម៉ឺនុយទូរស័ព្ទ (Mobile Menu Button) -->
+                <div class="flex items-center space-x-2 lg:hidden">
+                    <button onclick="toggleLanguage()" class="px-2.5 py-1.5 rounded-lg border border-khmer-gold/50 text-xs font-semibold text-khmer-gold">
+                        <span id="langLabelMobile">KH/EN</span>
+                    </button>
+                    <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="p-2.5 rounded-xl text-white hover:bg-white/10 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
                 </div>
-              </div>
             </div>
-          </div>
-          <div class="col-lg-4">
-            <div class="section-title">
-              <h2>Trending</h2>
-            </div>
-
-            <div class="trend-entry d-flex">
-              <div class="number align-self-start">01</div>
-              <div class="trend-contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-
-            <div class="trend-entry d-flex">
-              <div class="number align-self-start">02</div>
-              <div class="trend-contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-
-            <div class="trend-entry d-flex">
-              <div class="number align-self-start">03</div>
-              <div class="trend-contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-
-            <div class="trend-entry d-flex">
-              <div class="number align-self-start">04</div>
-              <div class="trend-contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-            
-            <p>
-              <a href="#" class="more">See All Trends <span class="icon-keyboard_arrow_right"></span></a>
-            </p>
-
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- END section -->
-
-    <div class="py-0">
-      <div class="container">
-        <div class="half-post-entry d-block d-lg-flex bg-light">
-          <div class="img-bg" style="background-image: url('image2.jpg')"></div>
-          <div class="contents">
-           <i><p style="font-family: khmer; font-size: 18px;"><a href="">អ្នកដែលដឹងតម្លៃពេលវេលា គឺជាមនុស្សដែលអាចបង្កើតអនាគតរឹងមាំ ។</a></p></i>
-               
-            <p class="mb-3" style="font-family: khmer;">“ពេលអាយុ ២០ ឆ្នាំ អ្នកខ្វាយខ្វល់នឹងអ្វីដែល មនុស្សនៅជុំវិញគិតពីអ្នក។ ពេលអាយុ ៤០ ឆ្នាំ អ្នកលែងសូវខ្វល់ពីអ្វីដែលគេគិតពីអ្នក ពេលដល់អាយុ ៦០ ឆ្នាំ ទើបអ្នកដឹងថាគ្មាននរណាម្នាក់ខ្វល់ពីអ្នកតាំងពីអើយមក។”</p>
-            
-            <div class="post-meta">
-              <span class="d-block"><a href="#">ថ្ងៃបង្ហោះ</a></span>
-              <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </div>
-    <!----
-    <div class="site-section">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-6">
-            <div class="section-title">
-              <h2>Politics</h2>
-            </div>
-            <div class="post-entry-2 d-flex">
-              <div class="thumbnail" style="background-image: url('https://preview.colorlib.com/theme/meranda/images/img_v_1.jpg')"></div>
-              <div class="contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi temporibus praesentium neque, voluptatum quam quibusdam.</p>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-            <div class="post-entry-2 d-flex">
-              <div class="thumbnail" style="background-image: url('https://preview.colorlib.com/theme/meranda/images/img_v_2.jpg')"></div>
-              <div class="contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi temporibus praesentium neque, voluptatum quam quibusdam.</p>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-            <div class="post-entry-2 d-flex">
-              <div class="thumbnail" style="background-image: url('https://preview.colorlib.com/theme/meranda/images/img_v_3.jpg')"></div>
-              <div class="contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi temporibus praesentium neque, voluptatum quam quibusdam.</p>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="section-title">
-              <h2>Business</h2>
-            </div>
-            <div class="post-entry-2 d-flex">
-              <div class="thumbnail" style="background-image: url('https://preview.colorlib.com/theme/meranda/images/img_v_1.jpg')"></div>
-              <div class="contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi temporibus praesentium neque, voluptatum quam quibusdam.</p>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-            <div class="post-entry-2 d-flex">
-              <div class="thumbnail" style="background-image: url('https://preview.colorlib.com/theme/meranda/images/img_v_2.jpg')"></div>
-              <div class="contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi temporibus praesentium neque, voluptatum quam quibusdam.</p>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-            <div class="post-entry-2 d-flex">
-              <div class="thumbnail" style="background-image: url('https://preview.colorlib.com/theme/meranda/images/img_v_3.jpg')"></div>
-              <div class="contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi temporibus praesentium neque, voluptatum quam quibusdam.</p>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-
-
-    <div class="site-section">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-9">
-            <div class="section-title">
-              <h2>Recent News</h2>
-            </div>
-            <div class="post-entry-2 d-flex">
-              <div class="thumbnail order-md-2" style="background-image: url('https://preview.colorlib.com/theme/meranda/images/img_h_4.jpg')"></div>
-              <div class="contents order-md-1 pl-0">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi temporibus praesentium neque, voluptatum quam quibusdam.</p>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-
-            <div class="post-entry-2 d-flex">
-              <div class="thumbnail order-md-2" style="background-image: url('https://preview.colorlib.com/theme/meranda/images/img_h_3.jpg')"></div>
-              <div class="contents order-md-1 pl-0">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi temporibus praesentium neque, voluptatum quam quibusdam.</p>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-
-            <div class="post-entry-2 d-flex">
-              <div class="thumbnail order-md-2" style="background-image: url('https://preview.colorlib.com/theme/meranda/images/img_h_3.jpg')"></div>
-              <div class="contents order-md-1 pl-0">
-                <span class="caption mb-4 d-block">Editor's Pick</span>
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi temporibus praesentium neque, voluptatum quam quibusdam.</p>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-3">
-            <div class="section-title">
-              <h2>Popular Posts</h2>
-            </div>
-
-            <div class="trend-entry d-flex">
-              <div class="number align-self-start">01</div>
-              <div class="trend-contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-
-            <div class="trend-entry d-flex">
-              <div class="number align-self-start">02</div>
-              <div class="trend-contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-
-            <div class="trend-entry d-flex">
-              <div class="number align-self-start">03</div>
-              <div class="trend-contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-
-            <div class="trend-entry d-flex pl-0">
-              <div class="number align-self-start">04</div>
-              <div class="trend-contents">
-                <h2><a href="https://preview.colorlib.com/theme/meranda/blog-single.html">News Needs to Meet Its Audiences Where They Are</a></h2>
-                <div class="post-meta">
-                  <span class="d-block"><a href="#">Dave Rogers</a> in <a href="#">News</a></span>
-                  <span class="date-read">Jun 14 <span class="mx-1">&bullet;</span> 3 min read <span class="icon-star2"></span></span>
-                </div>
-              </div>
-            </div>
-            
-            <p>
-              <a href="#" class="more">See All Popular <span class="icon-keyboard_arrow_right"></span></a>
-            </p>
-          </div>
         </div>
 
-        <div class="row">
-          <div class="col-lg-6">
-            <ul class="custom-pagination list-unstyled">
-              <li><a href="#">1</a></li>
-              <li class="active">2</li>
-              <li><a href="#">3</a></li>
-              <li><a href="#">4</a></li>
-            </ul>
-          </div>
+        <!-- ម៉ឺនុយទូរស័ព្ទ (Mobile Dropdown) -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-khmer-navy border-t border-khmer-gold/20 px-4 pt-3 pb-6 space-y-2">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-white hover:bg-khmer-royal" data-i18n="navHome">ទំព័រដើម</a>
+            <a href="#destinations" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-slate-200 hover:bg-khmer-royal" data-i18n="navDest">តំបន់ទេសចរណ៍</a>
+            <a href="#culture" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-slate-200 hover:bg-khmer-royal" data-i18n="navCulture">វប្បធម៌ និងម្ហូបអាហារ</a>
+            <a href="#planner" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-slate-200 hover:bg-khmer-royal" data-i18n="navPlanner">គម្រោងដំណើរកម្សាន្ត</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-slate-200 hover:bg-khmer-royal" data-i18n="navContact">ទំនាក់ទំនង</a>
         </div>
-      </div>
-    </div>
+    </header>
 
-    <div class="site-section subscribe bg-light">
-      <div class="container">
-        <form action="#" class="row align-items-center">
-          <div class="col-md-5 mr-auto">
-            <h2>Newsletter Subcribe</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perferendis aspernatur ut at quae omnis pariatur obcaecati possimus nisi ea iste!</p>
-          </div>
-          <div class="col-md-6 ml-auto">
-            <div class="d-flex">
-              <input type="email" class="form-control" placeholder="Enter your email">
-              <button type="submit" class="btn btn-secondary" ><span class="icon-paper-plane"></span></button>
-            </div>
-          </div>
-        </form>
-      </div>
-    </div>-->
-
-
-    
-    <div class="footer">
-      <div class="container">
+    <!-- 2. ផ្នែកបង្ហាញធំ (Hero Section) -->
+    <section id="home" class="relative min-h-[92vh] flex items-center justify-center pt-20 overflow-hidden">
+        <!-- រូបភាពផ្ទៃខាងក្រោយប្រាសាទអង្គរវត្ត -->
+        <img src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1920&q=85" 
+             onerror="this.src='https://placehold.co/1920x1080/0B192C/D4AF37?text=Angkor+Wat+Cambodia'"
+             alt="ប្រាសាទអង្គរវត្ត" 
+             class="absolute inset-0 w-full h-full object-cover object-center scale-105 animate-[pulse_25s_ease-in-out_infinite]">
         
+        <!-- ស្រទាប់ពណ៌ខៀវចាស់ស្រទន់ -->
+        <div class="absolute inset-0 hero-gradient"></div>
 
-        <div class="row">
-          <div class="col-12">
-            <div class="copyright">
-                <p>
-                    <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-                    Copyright &copy;<script>document.write(new Date().getFullYear());</script>Sileuk</a>
-                    <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-                    </p>
+        <!-- ខ្លឹមសារ Hero -->
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-khmer-gold/20 border border-khmer-gold/40 backdrop-blur-sm text-khmer-goldLight text-xs sm:text-sm font-medium mb-6">
+                <i class="fa-solid fa-sparkles text-khmer-gold"></i>
+                <span data-i18n="heroBadge">ស្វែងយល់ពីអច្ឆរិយភាពនៃទឹកដីសុវណ្ណភូមិ</span>
             </div>
-          </div>
+
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6 tracking-tight drop-shadow-md" data-i18n="heroTitle">
+                សូមស្វាគមន៍មកកាន់<br class="hidden sm:inline">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-khmer-goldLight via-khmer-gold to-amber-300">ព្រះរាជាណាចក្រអច្ឆរិយៈ</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-200 max-w-2xl mx-auto mb-10 leading-relaxed font-light" data-i18n="heroDesc">
+                ទទួលយកបទពិសោធន៍ដ៏អស្ចារ្យពីប្រាង្គប្រាសាទបុរាណដ៏ល្បីល្បាញ ឆ្នេរសមុទ្រខ្សាច់សក្បុស ព្រៃភ្នំធម្មជាតិដ៏ស្រស់បំព្រង និងស្នាមញញឹមដ៏កក់ក្តៅរបស់ប្រជាជនកម្ពុជា។
+            </p>
+
+            <!-- ប្រអប់ស្វែងរកគោលដៅទេសចរណ៍ (Search Box) -->
+            <div class="max-w-3xl mx-auto bg-white/95 backdrop-blur-md p-2.5 sm:p-3 rounded-2xl shadow-2xl border border-khmer-gold/30">
+                <form onsubmit="handleHeroSearch(event)" class="flex flex-col sm:flex-row items-center gap-2.5">
+                    <div class="flex items-center w-full sm:flex-1 px-3 py-2 bg-slate-100/80 rounded-xl">
+                        <i class="fa-solid fa-location-dot text-khmer-goldDark mr-3"></i>
+                        <input type="text" id="heroSearchInput" placeholder="ស្វែងរកតំបន់ទេសចរណ៍ (ឧ. អង្គរវត្ត, កោះរ៉ុង, ភ្នំបូកគោ...)" 
+                               class="w-full bg-transparent text-khmer-navy placeholder-slate-500 text-sm focus:outline-none">
+                    </div>
+                    <div class="flex items-center w-full sm:w-48 px-3 py-2 bg-slate-100/80 rounded-xl">
+                        <i class="fa-solid fa-layer-group text-khmer-goldDark mr-2.5"></i>
+                        <select id="heroCategorySelect" class="w-full bg-transparent text-khmer-navy text-sm focus:outline-none cursor-pointer">
+                            <option value="all">គ្រប់ប្រភេទ</option>
+                            <option value="history">ប្រវត្តិសាស្ត្រ</option>
+                            <option value="beach">ឆ្នេរសមុទ្រ</option>
+                            <option value="nature">ធម្មជាតិ/ភ្នំ</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full sm:w-auto px-7 py-3 rounded-xl bg-gradient-to-r from-khmer-navy to-khmer-royal hover:from-khmer-goldDark hover:to-khmer-gold text-white hover:text-khmer-navy font-semibold text-sm transition-all shadow-md flex items-center justify-center space-x-2 cursor-pointer">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <span data-i18n="searchBtn">ស្វែងរក</span>
+                    </button>
+                </form>
+            </div>
+
+            <!-- ស្ថិតិសង្ខេប -->
+            <div class="grid grid-cols-3 gap-4 max-w-xl mx-auto mt-12 pt-8 border-t border-white/15 text-center">
+                <div>
+                    <p class="text-2xl sm:text-3xl font-bold text-khmer-gold">២៥</p>
+                    <p class="text-xs sm:text-sm text-slate-300 mt-1" data-i18n="statProvinces">រាជធានី-ខេត្ត</p>
+                </div>
+                <div>
+                    <p class="text-2xl sm:text-3xl font-bold text-khmer-gold">៤,០០០+</p>
+                    <p class="text-xs sm:text-sm text-slate-300 mt-1" data-i18n="statTemples">ប្រាង្គប្រាសាទបុរាណ</p>
+                </div>
+                <div>
+                    <p class="text-2xl sm:text-3xl font-bold text-khmer-gold">៤៤០ គ.ម</p>
+                    <p class="text-xs sm:text-sm text-slate-300 mt-1" data-i18n="statCoast">ឆ្នេរសមុទ្រដ៏ស្រស់ស្អាត</p>
+                </div>
+            </div>
         </div>
-      </div>
+    </section>
+
+    <!-- 3. ផ្នែកតំបន់ទេសចរណ៍ពេញនិយម (Popular Destinations) -->
+    <section id="destinations" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- ចំណងជើងផ្នែក -->
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-khmer-goldDark font-semibold text-sm tracking-wider uppercase" data-i18n="destSub">គោលដៅក្នុងក្តីស្រមៃ</span>
+            <h2 class="text-3xl sm:text-4xl font-bold text-khmer-navy mt-2 mb-4" data-i18n="destTitle">តំបន់ទេសចរណ៍ពេញនិយម</h2>
+            <div class="w-24 h-1 bg-gradient-to-r from-khmer-navy via-khmer-gold to-khmer-navy mx-auto rounded-full mb-4"></div>
+            <p class="text-slate-600 text-sm sm:text-base" data-i18n="destDesc">ជ្រើសរើសប្រភេទតំបន់ទេសចរណ៍ដែលលោកអ្នកចូលចិត្ត ដើម្បីស្វែងយល់ពីសម្រស់ធម្មជាតិ និងបេតិកភណ្ឌដ៏អស្ចារ្យរបស់កម្ពុជា។</p>
+        </div>
+
+        <!-- ប៊ូតុងច្រោះតាមប្រភេទ (Filter Tabs) -->
+        <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-12" id="filterContainer">
+            <button onclick="filterDestinations('all')" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-khmer-navy text-white shadow-md cursor-pointer">
+                <i class="fa-solid fa-compass mr-1.5 text-khmer-gold"></i> <span data-i18n="filterAll">ទាំងអស់</span>
+            </button>
+            <button onclick="filterDestinations('history')" data-filter="history" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-khmer-navy border border-slate-200 hover:border-khmer-gold cursor-pointer">
+                <i class="fa-solid fa-landmark mr-1.5 text-khmer-goldDark"></i> <span data-i18n="filterHistory">ប្រវត្តិសាស្ត្រ</span>
+            </button>
+            <button onclick="filterDestinations('beach')" data-filter="beach" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-khmer-navy border border-slate-200 hover:border-khmer-gold cursor-pointer">
+                <i class="fa-solid fa-umbrella-beach mr-1.5 text-khmer-goldDark"></i> <span data-i18n="filterBeach">ឆ្នេរសមុទ្រ</span>
+            </button>
+            <button onclick="filterDestinations('nature')" data-filter="nature" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-khmer-navy border border-slate-200 hover:border-khmer-gold cursor-pointer">
+                <i class="fa-solid fa-mountain-sun mr-1.5 text-khmer-goldDark"></i> <span data-i18n="filterNature">ធម្មជាតិ/ភ្នំ</span>
+            </button>
+        </div>
+
+        <!-- បណ្តុំកាតតំបន់ទេសចរណ៍ (Destinations Grid) -->
+        <div id="destinationsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- កាតនឹងត្រូវបានបង្កើតដោយ JavaScript -->
+        </div>
+
+        <!-- សារបង្ហាញពេលរកមិនឃើញ -->
+        <div id="noResultsMsg" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-200">
+            <i class="fa-solid fa-map-location-dot text-4xl text-slate-300 mb-3"></i>
+            <p class="text-slate-600 font-medium">មិនមានតំបន់ទេសចរណ៍ត្រូវនឹងការស្វែងរករបស់លោកអ្នកទេ។</p>
+            <button onclick="resetFilters()" class="mt-4 px-5 py-2 rounded-xl bg-khmer-navy text-white text-sm hover:bg-khmer-gold hover:text-khmer-navy transition-colors">
+                បង្ហាញទាំងអស់ឡើងវិញ
+            </button>
+        </div>
+    </section>
+
+    <!-- 4. ផ្នែកបទពិសោធន៍វប្បធម៌ និងម្ហូបអាហារខ្មែរ (Culture & Cuisine) -->
+    <section id="culture" class="py-20 sm:py-24 bg-khmer-navy text-white relative overflow-hidden">
+        <div class="absolute inset-0 kbach-border opacity-10"></div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-khmer-gold font-semibold text-sm tracking-wider uppercase" data-i18n="cultureSub">អត្តសញ្ញាណជាតិខ្មែរ</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2 mb-4" data-i18n="cultureTitle">បទពិសោធន៍វប្បធម៌ និងម្ហូបអាហារខ្មែរ</h2>
+                <div class="w-24 h-1 bg-khmer-gold mx-auto rounded-full mb-4"></div>
+                <p class="text-slate-300 text-sm sm:text-base" data-i18n="cultureDesc">ស្វែងយល់ពីសិល្បៈរបាំបុរាណ ពិធីបុណ្យប្រពៃណីជាតិ និងរសជាតិម្ហូបអាហារខ្មែរដ៏ឈ្ងុយឆ្ងាញ់ដែលបន្សល់ទុករាប់ពាន់ឆ្នាំ។</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- កាតទី១៖ របាំអប្សរា -->
+                <div class="bg-khmer-royal/40 backdrop-blur-sm border border-khmer-gold/25 rounded-2xl overflow-hidden card-hover flex flex-col">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaf_mbcI4b2xJH_fqOwbokUMj_m-SxLQbxsrnIUsRKnupjJxetezZMfUGF&s=10" 
+                             onerror="this.src='https://placehold.co/800x600/1E3E62/D4AF37?text=Apsara+Dance'"
+                             alt="របាំអប្សរា" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-khmer-navy/85 text-khmer-gold text-xs font-semibold border border-khmer-gold/40">
+                            <i class="fa-solid fa-masks-theater mr-1"></i> សិល្បៈបុរាណ
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-khmer-goldLight mb-2">របាំព្រះរាជទ្រព្យ (របាំអប្សរា)</h3>
+                            <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                                ជារបាំបុរាណដ៏វិសេសវិសាលរបស់ព្រះរាជាណាចក្រកម្ពុជា ដែលត្រូវបានចុះក្នុងបញ្ជីបេតិកភណ្ឌវប្បធម៌អរូបីនៃមនុស្សជាតិរបស់អង្គការយូណេស្កូ។ ក្បាច់រាំទន់ភ្លន់ឆ្លុះបញ្ចាំងពីទេពអប្សរនៅតាមជញ្ជាំងប្រាសាទអង្គរ។
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-khmer-gold">
+                            <span><i class="fa-solid fa-award mr-1"></i> បេតិកភណ្ឌ UNESCO (២០០៣)</span>
+                            <span>សៀមរាប & ភ្នំពេញ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- កាតទី២៖ អាម៉ុកត្រី -->
+                <div class="bg-khmer-royal/40 backdrop-blur-sm border border-khmer-gold/25 rounded-2xl overflow-hidden card-hover flex flex-col">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2TJXz7L7TQWGgYDWc34tZyI7Rp5ZFjop8kShZy1RfeD3OhvkcyRooHGo&s=10" 
+                             onerror="this.src='https://placehold.co/800x600/1E3E62/D4AF37?text=Khmer+Fish+Amok'"
+                             alt="អាម៉ុកត្រី" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-khmer-navy/85 text-khmer-gold text-xs font-semibold border border-khmer-gold/40">
+                            <i class="fa-solid fa-utensils mr-1"></i> ម្ហូបប្រចាំជាតិ
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-khmer-goldLight mb-2">អាម៉ុកត្រីខ្មែរ (Fish Amok)</h3>
+                            <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                                ជាមុខម្ហូបប្រពៃណីដ៏ល្បីល្បាញបំផុតរបស់ខ្មែរ ចម្អិនពីសាច់ត្រីស្រស់ គ្រឿងបុកខ្មែរ ខ្ទិះដូង និងស្លឹកញ ចំហុយក្នុងកន្ទោងស្លឹកចេក ផ្តល់នូវក្លិនឈ្ងុយប្រហើរ និងរសជាតិផ្អែមឡមៗដ៏ពិសេស។
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-khmer-gold">
+                            <span><i class="fa-solid fa-star mr-1"></i> អាហារពេញនិយមលំដាប់ទី១</span>
+                            <span>ទូទាំងប្រទេសកម្ពុជា</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- កាតទី៣៖ បុណ្យអុំទូក -->
+                <div class="bg-khmer-royal/40 backdrop-blur-sm border border-khmer-gold/25 rounded-2xl overflow-hidden card-hover flex flex-col">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="https://senate.gov.kh/wp-content/uploads/2023/11/D_2023-11-28_9.jpg" 
+                             onerror="this.src='https://placehold.co/800x600/1E3E62/D4AF37?text=Water+Festival+Cambodia'"
+                             alt="ព្រះរាជពិធីបុណ្យអុំទូក" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-khmer-navy/85 text-khmer-gold text-xs font-semibold border border-khmer-gold/40">
+                            <i class="fa-solid fa-water mr-1"></i> ពិធីបុណ្យជាតិ
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-khmer-goldLight mb-2">ព្រះរាជពិធីបុណ្យអុំទូក</h3>
+                            <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                                ប្រារព្ធឡើងជារៀងរាល់ឆ្នាំនៅខែកត្តិក ដើម្បីរំលឹកដល់គុណូបការៈកងទ័ពជើងទឹកខ្មែរសម័យអង្គរ និងដឹងគុណដល់ព្រះគង្គា។ មានការប្រណាំងទូកង បណ្តែតប្រទីប អកអំបុក និងសំពះព្រះខែយ៉ាងអធិកអធម។
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-khmer-gold">
+                            <span><i class="fa-solid fa-calendar-days mr-1"></i> ខែវិច្ឆិកា (ខែកត្តិក)</span>
+                            <span>ទន្លេចតុមុខ ភ្នំពេញ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ផ្នែករៀបចំគម្រោងដំណើរកម្សាន្ត (Interactive Trip Planner / Booking Calculator) -->
+    <section id="planner" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-khmer-goldDark font-semibold text-sm tracking-wider uppercase" data-i18n="plannerSub">រៀបចំផែនការងាយៗ</span>
+            <h2 class="text-3xl sm:text-4xl font-bold text-khmer-navy mt-2 mb-4" data-i18n="plannerTitle">គណនាតម្លៃ និងកក់គម្រោងដំណើរកម្សាន្ត</h2>
+            <div class="w-24 h-1 bg-gradient-to-r from-khmer-navy via-khmer-gold to-khmer-navy mx-auto rounded-full mb-4"></div>
+            <p class="text-slate-600 text-sm sm:text-base" data-i18n="plannerDesc">ជ្រើសរើសគោលដៅ ចំនួនថ្ងៃ ចំនួនអ្នកដំណើរ និងកម្រិតស្នាក់នៅ ដើម្បីប៉ាន់ស្មានតម្លៃកញ្ចប់ទស្សនកិច្ចរបស់លោកអ្នកភ្លាមៗ។</p>
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+            <!-- ផ្នែកបញ្ចូលទិន្នន័យ (Form Controls) -->
+            <div class="lg:col-span-7 p-6 sm:p-10 space-y-6">
+                <h3 class="text-xl font-bold text-khmer-navy flex items-center">
+                    <span class="w-8 h-8 rounded-lg bg-khmer-gold/20 text-khmer-goldDark flex items-center justify-center mr-3 text-sm">
+                        <i class="fa-solid fa-sliders"></i>
+                    </span>
+                    កំណត់ព័ត៌មានដំណើរកម្សាន្ត
+                </h3>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <!-- ជ្រើសរើសគោលដៅ -->
+                    <div>
+                        <label class="block text-sm font-semibold text-khmer-navy mb-2">១. ជ្រើសរើសខេត្ត / គោលដៅ</label>
+                        <select id="planDestination" onchange="calculateTrip()" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-khmer-navy text-sm focus:outline-none focus:border-khmer-gold focus:ring-2 focus:ring-khmer-gold/20">
+                            <option value="65" data-name="សៀមរាប - អង្គរវត្ត">សៀមរាប - អង្គរវត្ត ($65/ថ្ងៃ/ម្នាក់)</option>
+                            <option value="85" data-name="ព្រះសីហនុ - កោះរ៉ុង">ព្រះសីហនុ - កោះរ៉ុង ($85/ថ្ងៃ/ម្នាក់)</option>
+                            <option value="55" data-name="កំពត - ភ្នំបូកគោ">កំពត - ភ្នំបូកគោ ($55/ថ្ងៃ/ម្នាក់)</option>
+                            <option value="75" data-name="មណ្ឌលគិរី - ទឹកជ្រោះប៊ូស្រា">មណ្ឌលគិរី - ទឹកជ្រោះប៊ូស្រា ($75/ថ្ងៃ/ម្នាក់)</option>
+                            <option value="50" data-name="ភ្នំពេញ - ព្រះបរមរាជវាំង">ភ្នំពេញ - ព្រះបរមរាជវាំង ($50/ថ្ងៃ/ម្នាក់)</option>
+                            <option value="70" data-name="ព្រះវិហារ - ប្រាសាទព្រះវិហារ">ព្រះវិហារ - ប្រាសាទព្រះវិហារ ($70/ថ្ងៃ/ម្នាក់)</option>
+                        </select>
+                    </div>
+
+                    <!-- កម្រិតស្នាក់នៅ -->
+                    <div>
+                        <label class="block text-sm font-semibold text-khmer-navy mb-2">២. កម្រិតសណ្ឋាគារ និងសេវាកម្ម</label>
+                        <select id="planTier" onchange="calculateTrip()" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-khmer-navy text-sm focus:outline-none focus:border-khmer-gold focus:ring-2 focus:ring-khmer-gold/20">
+                            <option value="1" data-tier="ស្តង់ដារ (ផ្កាយ ៣)">ស្តង់ដារ - ផ្កាយ ៣ (តម្លៃដើម)</option>
+                            <option value="1.35" data-tier="ប្រណីត (ផ្កាយ ៤)">ប្រណីត - ផ្កាយ ៤ (+35%)</option>
+                            <option value="1.8" data-tier="អភិជន (ផ្កាយ ៥ + មគ្គុទ្ទេសក៍ផ្ទាល់ខ្លួន)">អភិជន - ផ្កាយ ៥ (+80%)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
+                    <!-- ចំនួនថ្ងៃ -->
+                    <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200/80">
+                        <div class="flex justify-between items-center mb-2">
+                            <label class="text-sm font-semibold text-khmer-navy">៣. ចំនួនថ្ងៃស្នាក់នៅ</label>
+                            <span class="px-3 py-1 rounded-lg bg-khmer-navy text-khmer-gold font-bold text-sm"><span id="daysDisplay">3</span> ថ្ងៃ</span>
+                        </div>
+                        <input type="range" id="planDays" min="1" max="14" value="3" oninput="calculateTrip()" class="w-full accent-khmer-gold cursor-pointer">
+                        <div class="flex justify-between text-xs text-slate-400 mt-1">
+                            <span>១ ថ្ងៃ</span>
+                            <span>៧ ថ្ងៃ</span>
+                            <span>១៤ ថ្ងៃ</span>
+                        </div>
+                    </div>
+
+                    <!-- ចំនួនមនុស្ស -->
+                    <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200/80">
+                        <div class="flex justify-between items-center mb-2">
+                            <label class="text-sm font-semibold text-khmer-navy">៤. ចំនួនអ្នកដំណើរ</label>
+                            <span class="px-3 py-1 rounded-lg bg-khmer-navy text-khmer-gold font-bold text-sm"><span id="guestsDisplay">2</span> នាក់</span>
+                        </div>
+                        <div class="flex items-center space-x-3 mt-2">
+                            <button type="button" onclick="adjustGuests(-1)" class="w-10 h-10 rounded-xl bg-white border border-slate-300 hover:bg-khmer-navy hover:text-white font-bold transition-colors cursor-pointer">-</button>
+                            <input type="number" id="planGuests" min="1" max="30" value="2" onchange="calculateTrip()" class="w-full text-center py-2 rounded-xl border border-slate-300 bg-white font-bold text-khmer-navy">
+                            <button type="button" onclick="adjustGuests(1)" class="w-10 h-10 rounded-xl bg-white border border-slate-300 hover:bg-khmer-navy hover:text-white font-bold transition-colors cursor-pointer">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- សេវាកម្មបន្ថែម -->
+                <div>
+                    <label class="block text-sm font-semibold text-khmer-navy mb-2.5">៥. សេវាកម្មបន្ថែម (ជម្រើស)</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <label class="flex items-center p-3 rounded-xl border border-slate-200 hover:border-khmer-gold cursor-pointer bg-slate-50/50">
+                            <input type="checkbox" id="addonGuide" value="25" onchange="calculateTrip()" class="w-4 h-4 accent-khmer-navy rounded mr-3">
+                            <span class="text-sm text-slate-700">មគ្គុទ្ទេសក៍ទេសចរណ៍ (+$25/ថ្ងៃ)</span>
+                        </label>
+                        <label class="flex items-center p-3 rounded-xl border border-slate-200 hover:border-khmer-gold cursor-pointer bg-slate-50/50">
+                            <input type="checkbox" id="addonCar" value="35" onchange="calculateTrip()" class="w-4 h-4 accent-khmer-navy rounded mr-3">
+                            <span class="text-sm text-slate-700">រថយន្តឯកជនដឹកជញ្ជូន (+$35/ថ្ងៃ)</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ផ្នែកបង្ហាញតម្លៃសរុប និងកក់ភ្លាមៗ (Summary Card) -->
+            <div class="lg:col-span-5 bg-gradient-to-br from-khmer-navy via-khmer-royal to-khmer-navy text-white p-6 sm:p-10 flex flex-col justify-between relative">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-khmer-gold/10 rounded-bl-full pointer-events-none"></div>
+                
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full bg-khmer-gold/20 text-khmer-gold text-xs font-semibold mb-4">
+                        <i class="fa-solid fa-receipt mr-1"></i> សង្ខេបគម្រោងដំណើរកម្សាន្ត
+                    </span>
+                    <h4 class="text-2xl font-bold text-white mb-6">តម្លៃប៉ាន់ស្មានសរុប</h4>
+
+                    <div class="space-y-3.5 text-sm border-b border-white/15 pb-6">
+                        <div class="flex justify-between">
+                            <span class="text-slate-300">គោលដៅ៖</span>
+                            <span id="summaryDest" class="font-semibold text-khmer-goldLight">សៀមរាប - អង្គរវត្ត</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-300">កម្រិតស្នាក់នៅ៖</span>
+                            <span id="summaryTier" class="font-medium">ស្តង់ដារ (ផ្កាយ ៣)</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-300">រយៈពេល និងចំនួនមនុស្ស៖</span>
+                            <span id="summaryDuration" class="font-medium">3 ថ្ងៃ • 2 នាក់</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-300">សេវាកម្មបន្ថែម៖</span>
+                            <span id="summaryAddons" class="font-medium text-slate-200">គ្មាន</span>
+                        </div>
+                    </div>
+
+                    <div class="py-6">
+                        <div class="flex items-baseline justify-between">
+                            <span class="text-slate-300 text-sm">តម្លៃសរុបរួម៖</span>
+                            <div class="text-right">
+                                <span id="totalPrice" class="text-4xl sm:text-5xl font-bold text-khmer-gold">$390</span>
+                                <span class="block text-xs text-slate-300 mt-1">បញ្ចូលពន្ធ និងអាហារពេលព្រឹករួចរាល់</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ទម្រង់កក់រហ័ស -->
+                <form onsubmit="submitBooking(event)" class="space-y-3 pt-2">
+                    <input type="text" id="bookingName" required placeholder="ឈ្មោះពេញរបស់លោកអ្នក" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-300 text-sm focus:outline-none focus:border-khmer-gold">
+                    <input type="tel" id="bookingPhone" required placeholder="លេខទូរស័ព្ទទំនាក់ទំនង (ឧ. 012 345 678)" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-300 text-sm focus:outline-none focus:border-khmer-gold">
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-khmer-gold to-amber-400 hover:from-amber-400 hover:to-khmer-gold text-khmer-navy font-bold text-sm shadow-lg transition-all flex items-center justify-center space-x-2 cursor-pointer">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        <span>កក់កញ្ចប់ទស្សនកិច្ចឥឡូវនេះ</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ផ្នែកបាតទំព័រ (Footer) -->
+    <footer id="contact" class="bg-khmer-navy text-slate-300 border-t-4 border-khmer-gold">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <!-- អំពីយើង -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-xl bg-khmer-gold flex items-center justify-center text-khmer-navy">
+                            <i class="fa-solid fa-gopuram text-lg"></i>
+                        </div>
+                        <span class="text-xl font-bold text-white">ទេសចរណ៍កម្ពុជា</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        វេទិកាផ្សព្វផ្សាយទេសចរណ៍ផ្លូវការសម្រាប់ណែនាំតំបន់ទេសចរណ៍ដ៏ស្រស់ស្អាត វប្បធម៌ អរិយធម៌ដ៏រុងរឿង និងសេវាកម្មរៀបចំដំណើរកម្សាន្តទូទាំងព្រះរាជាណាចក្រកម្ពុជា។
+                    </p>
+                    <div class="flex space-x-3 pt-2">
+                        <a href="#contact" class="w-9 h-9 rounded-full bg-white/10 hover:bg-khmer-gold hover:text-khmer-navy flex items-center justify-center transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#contact" class="w-9 h-9 rounded-full bg-white/10 hover:bg-khmer-gold hover:text-khmer-navy flex items-center justify-center transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#contact" class="w-9 h-9 rounded-full bg-white/10 hover:bg-khmer-gold hover:text-khmer-navy flex items-center justify-center transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#contact" class="w-9 h-9 rounded-full bg-white/10 hover:bg-khmer-gold hover:text-khmer-navy flex items-center justify-center transition-colors"><i class="fa-brands fa-telegram"></i></a>
+                    </div>
+                </div>
+
+                <!-- តំណភ្ជាប់រហ័ស -->
+                <div>
+                    <h4 class="text-white font-bold mb-4 text-base">តំណភ្ជាប់សំខាន់ៗ</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-khmer-gold transition-colors"><i class="fa-solid fa-angle-right text-khmer-gold mr-2"></i>ទំព័រដើម</a></li>
+                        <li><a href="#destinations" class="hover:text-khmer-gold transition-colors"><i class="fa-solid fa-angle-right text-khmer-gold mr-2"></i>តំបន់ទេសចរណ៍ពេញនិយម</a></li>
+                        <li><a href="#culture" class="hover:text-khmer-gold transition-colors"><i class="fa-solid fa-angle-right text-khmer-gold mr-2"></i>វប្បធម៌ និងម្ហូបអាហារខ្មែរ</a></li>
+                        <li><a href="#planner" class="hover:text-khmer-gold transition-colors"><i class="fa-solid fa-angle-right text-khmer-gold mr-2"></i>គណនាតម្លៃដំណើរកម្សាន្ត</a></li>
+                    </ul>
+                </div>
+
+                <!-- ខេត្តទេសចរណ៍ល្បីៗ -->
+                <div>
+                    <h4 class="text-white font-bold mb-4 text-base">គោលដៅពេញនិយម</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#destinations" onclick="filterDestinations('history')" class="hover:text-khmer-gold transition-colors">ខេត្តសៀមរាប (អង្គរវត្ត)</a></li>
+                        <li><a href="#destinations" onclick="filterDestinations('beach')" class="hover:text-khmer-gold transition-colors">ខេត្តព្រះសីហនុ (កោះរ៉ុង)</a></li>
+                        <li><a href="#destinations" onclick="filterDestinations('nature')" class="hover:text-khmer-gold transition-colors">ខេត្តកំពត (ភ្នំបូកគោ)</a></li>
+                        <li><a href="#destinations" onclick="filterDestinations('nature')" class="hover:text-khmer-gold transition-colors">ខេត្តមណ្ឌលគិរី (ប៊ូស្រា)</a></li>
+                    </ul>
+                </div>
+
+                <!-- ព័ត៌មានទំនាក់ទំនង -->
+                <div>
+                    <h4 class="text-white font-bold mb-4 text-base">ទំនាក់ទំនងយើង</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-location-dot text-khmer-gold mt-1"></i>
+                            <span>មហាវិថីព្រះមុនីវង្ស, រាជធានីភ្នំពេញ, ព្រះរាជាណាចក្រកម្ពុជា</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-phone text-khmer-gold"></i>
+                            <span>+855 (0) 23 888 999 / 012 888 999</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-envelope text-khmer-gold"></i>
+                            <span>info@visitcambodia.gov.kh</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400 gap-4">
+                <p>&copy; ២០២៦ ទិត្យ ស៊ីលឹក​ {កូនអ្នក ខេត្តបាតដំបង}. រក្សាសិទ្ធិគ្រប់យ៉ាង។</p>
+                <p>រចនាឡើងដោយមោទនភាពសម្រាប់ព្រះរាជាណាចក្រអច្ឆរិយៈ <i class="fa-solid fa-heart text-khmer-gold"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ModalPopup បង្ហាញព័ត៌មានលម្អិតនៃតំបន់ទេសចរណ៍ -->
+    <div id="destinationModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-khmer-navy/80 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-khmer-gold/30 animate-[fadeIn_0.25s_ease-out]">
+            <div class="relative h-64 sm:h-72">
+                <img id="modalImg" src="" alt="" class="w-full h-full object-cover">
+                <button onclick="closeModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-khmer-navy/80 text-white hover:bg-khmer-gold hover:text-khmer-navy flex items-center justify-center transition-colors cursor-pointer">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+                <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-khmer-navy via-khmer-navy/70 to-transparent p-6">
+                    <span id="modalBadge" class="px-3 py-1 rounded-full bg-khmer-gold text-khmer-navy text-xs font-bold"></span>
+                    <h3 id="modalTitle" class="text-2xl sm:text-3xl font-bold text-white mt-2"></h3>
+                </div>
+            </div>
+            <div class="p-6 sm:p-8 space-y-4">
+                <div class="flex flex-wrap gap-4 text-xs sm:text-sm text-slate-600 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+                    <span><i class="fa-solid fa-location-dot text-khmer-goldDark mr-1.5"></i><strong id="modalProvince"></strong></span>
+                    <span><i class="fa-solid fa-clock text-khmer-goldDark mr-1.5"></i>ពេលវេលាល្អបំផុត៖ <strong id="modalBestTime"></strong></span>
+                    <span><i class="fa-solid fa-tag text-khmer-goldDark mr-1.5"></i>តម្លៃចាប់ពី៖ <strong id="modalPrice" class="text-khmer-navy"></strong></span>
+                </div>
+                <p id="modalDescription" class="text-slate-700 text-sm sm:text-base leading-relaxed"></p>
+                
+                <div>
+                    <h4 class="font-bold text-khmer-navy text-sm mb-2">សកម្មភាពលេចធ្លោ៖</h4>
+                    <ul id="modalHighlights" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-600"></ul>
+                </div>
+
+                <div class="pt-4 flex flex-col sm:flex-row gap-3 justify-end border-t border-slate-100">
+                    <button onclick="closeModal()" class="px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 text-sm font-medium cursor-pointer">បិទផ្ទាំងនេះ</button>
+                    <button id="modalBookBtn" class="px-6 py-2.5 rounded-xl bg-khmer-navy hover:bg-khmer-gold text-white hover:text-khmer-navy text-sm font-semibold transition-colors cursor-pointer">
+                        <i class="fa-solid fa-calculator mr-1.5"></i> គណនាតម្លៃទៅតំបន់នេះ
+                    </button>
+                </div>
+            </div>
+        </div>
     </div>
-    
 
-  </div>
-  <!-- .site-wrap -->
+    <!-- Custom Notification Toast (ជំនួស alert()) -->
+    <div id="toastNotification" class="fixed bottom-6 right-6 z-50 hidden max-w-md bg-khmer-navy text-white border-l-4 border-khmer-gold px-5 py-4 rounded-2xl shadow-2xl transition-all">
+        <div class="flex items-start space-x-3">
+            <i class="fa-solid fa-circle-check text-khmer-gold text-xl mt-0.5"></i>
+            <div>
+                <h5 id="toastTitle" class="font-bold text-sm text-khmer-goldLight">ជោគជ័យ!</h5>
+                <p id="toastMessage" class="text-xs text-slate-200 mt-1 leading-relaxed"></p>
+            </div>
+            <button onclick="hideToast()" class="text-slate-400 hover:text-white ml-2">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+    </div>
 
+    <!-- JavaScript Logic -->
+    <script>
+        // ទិន្នន័យតំបន់ទេសចរណ៍ទាំង ៦
+        const destinationsData = [
+            {
+                id: 1,
+                title: "ប្រាសាទអង្គរវត្ត",
+                province: "ខេត្តសៀមរាប",
+                category: "history",
+                categoryLabel: "ប្រវត្តិសាស្ត្រ",
+                price: 65,
+                rating: "4.9",
+                bestTime: "វិច្ឆិកា - មីនា",
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjqMtBI0QrhpB1mPbEU6hO-iibzIL2RPBusnfcG4KvXQ&s=10",
+                fallback: "https://placehold.co/800x600/0B192C/D4AF37?text=Angkor+Wat",
+                shortDesc: "សំណង់សាសនាដ៏ធំជាងគេបំផុតលើពិភពលោក និងជានិមិត្តរូបនៃដួងព្រលឹងជាតិខ្មែរ ដែលសាងសង់ឡើងក្នុងសតវត្សទី១២។",
+                fullDesc: "ប្រាសាទអង្គរវត្ត គឺជាស្នាដៃស្ថាបត្យកម្មដ៏អស្ចារ្យបំផុតរបស់ព្រះបាទសូរ្យវរ្ម័នទី២ ក្នុងសតវត្សទី១២។ ប្រាសាទនេះល្បីល្បាញដោយសារក្បាច់ចម្លាក់ល្អិតល្អន់នៅតាមជញ្ជាំងថែវ និងទស្សនីយភាពថ្ងៃរះដ៏ស្រស់ត្រកាលឆ្លុះនឹងស្រះទឹកខាងមុខ។",
+                highlights: ["ទស្សនាថ្ងៃរះមុខប្រាសាទអង្គរវត្ត", "ទស្សនាចម្លាក់កូរសមុទ្រទឹកដោះ", "ជិះកង់កម្សាន្តក្នុងឧទ្យានអង្គរ", "ទស្សនាប្រាសាទបាយ័ន និងតាព្រហ្ម"]
+            },
+            {
+                id: 2,
+                title: "កោះរ៉ុង",
+                province: "ខេត្តព្រះសីហនុ",
+                category: "beach",
+                categoryLabel: "ឆ្នេរសមុទ្រ",
+                price: 85,
+                rating: "4.8",
+                bestTime: "វិច្ឆិកា - ឧសភា",
+                image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+                fallback: "https://placehold.co/800x600/1E3E62/D4AF37?text=Koh+Rong+Island",
+                shortDesc: "ឋានសួគ៌លើកោះដែលមានឆ្នេរខ្សាច់សក្បុស ទឹកសមុទ្រខៀវថ្លាដូចកញ្ចក់ និងប្លង់តុងបញ្ចេញពន្លឺពេលរាត្រី។",
+                fullDesc: "កោះរ៉ុង ជាកោះដ៏ធំ និងស្រស់ស្អាតបំផុតមួយនៅឈូងសមុទ្រថៃ។ ភ្ញៀវទេសចរអាចសម្រាកលំហែកាយលើឆ្នេរឡុងសិត (Long Set Beach) ឬឆ្នេរសុខសាន្ត មុជទឹកមើលផ្កាថ្ម និងគយគន់ប្លង់តុងភ្លឺផ្លេកនៅពេលយប់។",
+                highlights: ["មុជទឹកមើលផ្កាថ្ម និងហ្វូងត្រី", "សម្រាកលើឆ្នេរខ្សាច់សឡុងសិត", "ទស្សនាប្លង់តុងបញ្ចេញពន្លឺពេលយប់", "ជិះទូកកាយ៉ាក់តាមឆ្នេរសមុទ្រ"]
+            },
+            {
+                id: 3,
+                title: "ឧទ្យានជាតិភ្នំបូកគោ",
+                province: "ខេត្តកំពត",
+                category: "nature",
+                categoryLabel: "ធម្មជាតិ/ភ្នំ",
+                price: 55,
+                rating: "4.7",
+                bestTime: "ពេញមួយឆ្នាំ",
+                image: "https://vovworld.vn/sites/default/files/world/Uploaded/thanhbinh/2016_03_03/400356_14070113070020102889.jpg",
+                fallback: "https://placehold.co/800x600/0B192C/D4AF37?text=Bokor+Mountain",
+                shortDesc: "តំបន់ខ្ពង់រាបដែលមានអាកាសធាតុត្រជាក់ពេញមួយឆ្នាំ ពពកអ័ព្ទហោះកាត់ និងទេសភាពមើលឃើញសមុទ្រពីលើកំពូលភ្នំ។",
+                fullDesc: "ភ្នំបូកគោ ស្ថិតនៅកម្ពស់ជាង ១,០០០ ម៉ែត្រពីនីវ៉ូទឹកសមុទ្រ ផ្តល់នូវខ្យល់អាកាសបរិសុទ្ធ និងទេសភាពធម្មជាតិដ៏អស្ចារ្យ។ លោកអ្នកអាចទស្សនាវត្តសំពៅប្រាំ ទឹកជ្រោះពពកវិល វាលស្រែ៥០០ និងសំណង់ប្រវត្តិសាស្ត្របុរាណ។",
+                highlights: ["គយគន់ទេសភាពនៅវត្តសំពៅប្រាំ", "លេងទឹកនៅទឹកជ្រោះពពកវិល", "ទស្សនាព្រះពុទ្ធរូបលោកយាយម៉ៅ", "ភ្លក់រសជាតិទុរេនកំពតដ៏ល្បី"]
+            },
+            {
+                id: 4,
+                title: "ទឹកជ្រោះប៊ូស្រា",
+                province: "ខេត្តមណ្ឌលគិរី",
+                category: "nature",
+                categoryLabel: "ធម្មជាតិ/ភ្នំ",
+                price: 75,
+                rating: "4.8",
+                bestTime: "កក្កដា - មករា",
+                image: "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=900&q=80",
+                fallback: "https://placehold.co/800x600/1E3E62/D4AF37?text=Bousra+Waterfall",
+                shortDesc: "ទឹកជ្រោះធម្មជាតិបីដំណាក់ដ៏ធំជាងគេនៅកម្ពុជា ហ៊ុមព័ទ្ធដោយព្រៃព្រឹក្សា និងវប្បធម៌ជនជាតិដើមភាគតិចព្នង។",
+                fullDesc: "ទឹកជ្រោះប៊ូស្រា ស្ថិតនៅស្រុកពេជ្រាដា ខេត្តមណ្ឌលគិរី មានទឹកធ្លាក់យ៉ាងសន្ធឹកសន្ធាប់ចំនួន ៣ ដំណាក់ គ្របដណ្តប់ដោយព្រៃឈើបៃតងខ្ចី។ ទីនេះជាគោលដៅទេសចរណ៍ធម្មជាតិ និងវប្បធម៌ជនជាតិដើមភាគតិចដ៏ទាក់ទាញ។",
+                highlights: ["ងូតទឹកកម្សាន្តនៅទឹកជ្រោះប៊ូស្រា", "ជិះខ្សែរ៉ក (Zipline) ឆ្លងទឹកជ្រោះ", "ស្វែងយល់ពីវប្បធម៌ជនជាតិព្នង", "ទស្សនាសមុទ្រឈើ និងចម្ការកាហ្វេ"]
+            },
+            {
+                id: 5,
+                title: "ព្រះបរមរាជវាំងចតុមុខ",
+                province: "រាជធានីភ្នំពេញ",
+                category: "history",
+                categoryLabel: "ប្រវត្តិសាស្ត្រ",
+                price: 50,
+                rating: "4.8",
+                bestTime: "វិច្ឆិកា - មេសា",
+                image: "https://cambodiapropertyreport.com//storage/posts/January2020/110.jpg",
+                fallback: "https://placehold.co/800x600/0B192C/D4AF37?text=Royal+Palace+Phnom+Penh",
+                shortDesc: "សំណង់ស្ថាបត្យកម្មក្បាច់រចនាខ្មែរដ៏ល្អឯក មានដំបូលពណ៌មាសចែងចាំងនៅចំកណ្តាលបេះដូងនៃរាជធានីភ្នំពេញ។",
+                fullDesc: "ព្រះបរមរាជវាំង ជាទីប្រថាប់របស់ព្រះមហាក្សត្រនៃព្រះរាជាណាចក្រកម្ពុជា។ នៅក្នុងបរិវេណនេះមានប្រាសាទទេវាវិនិច្ឆ័យ ប្រាសាទខេមរិន្ទ និងព្រះវិហារព្រះកែវមរកត ដែលតម្កល់ព្រះពុទ្ធរូបធ្វើពីត្បូងមរកតដ៏មានតម្លៃ។",
+                highlights: ["ទស្សនាប្រាសាទទេវាវិនិច្ឆ័យ", "ចូលទស្សនាព្រះវិហារព្រះកែវមរកត", "ដើរកម្សាន្តតាមមាត់ទន្លេចតុមុខ", "ទស្សនាសារមន្ទីរជាតិក្បែរនោះ"]
+            },
+            {
+                id: 6,
+                title: "ប្រាសាទព្រះវិហារ",
+                province: "ខេត្តព្រះវិហារ",
+                category: "history",
+                categoryLabel: "ប្រវត្តិសាស្ត្រ",
+                price: 70,
+                rating: "4.9",
+                bestTime: "តុលា - មីនា",
+                image: "https://cambodiapropertyreport.com//storage/posts/July2021/422.jpg",
+                fallback: "https://placehold.co/800x600/1E3E62/D4AF37?text=Preah+Vihear+Temple",
+                shortDesc: "បេតិកភណ្ឌពិភពលោកសាងសង់នៅលើកំពូលភ្នំដងរែក កម្ពស់ ៦២៥ ម៉ែត្រ ដែលមានទេសភាពដ៏អស្ចារ្យបំផុត។",
+                fullDesc: "ប្រាសាទព្រះវិហារ ត្រូវបានចុះក្នុងបញ្ជីបេតិកភណ្ឌពិភពលោករបស់អង្គការយូណេស្កូនៅឆ្នាំ ២០០៨។ ប្រាសាទនេះលាតសន្ធឹងតាមបណ្តោយជួរភ្នំដងរែក មានគោបុរៈចំនួន ៥ និងទេសភាពពើយតាឌីដែលអាចមើលឃើញវាលទំនាបខាងក្រោមយ៉ាងធំល្វឹងល្វើយ។",
+                highlights: ["គយគន់ទេសភាពនៅចំណុចពើយតាឌី", "ទស្សនាស្ថាបត្យកម្មគោបុរៈទាំង ៥", "ស្វែងយល់ពីប្រវត្តិសាស្ត្រសម័យអង្គរ", "ថតរូបជាមួយពពកហោះជុំវិញប្រាសាទ"]
+            }
+        ];
 
-  <!-- loader -->
-  <div id="loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#ff5e15"/></svg></div>
-  <script src="jquery-3.3.1.min.js"></script>
-  <script src="jquery-ui.js"></script>
-  <script src="owl.carousel.min.js"></script>
-  <script src="bootstrap-datepicker.min.js"></script>
-  <script src="aos.js"></script>
+        // ពាក្យបកប្រែសម្រាប់ប៊ូតុងប្តូរភាសា (ខ្មែរ / English)
+        let currentLang = 'km';
+        const translations = {
+            km: {
+                brandName: "ទេសចរណ៍កម្ពុជា",
+                brandSub: "ព្រះរាជាណាចក្រអច្ឆរិយៈ",
+                navHome: "ទំព័រដើម",
+                navDest: "តំបន់ទេសចរណ៍",
+                navCulture: "វប្បធម៌ និងម្ហូបអាហារ",
+                navPlanner: "គម្រោងដំណើរកម្សាន្ត",
+                navContact: "ទំនាក់ទំនង",
+                heroBadge: "ស្វែងយល់ពីអច្ឆរិយភាពនៃទឹកដីសុវណ្ណភូមិ",
+                heroTitle: "សូមស្វាគមន៍មកកាន់<br class='hidden sm:inline'><span class='text-transparent bg-clip-text bg-gradient-to-r from-khmer-goldLight via-khmer-gold to-amber-300'>ព្រះរាជាណាចក្រអច្ឆរិយៈ</span>",
+                heroDesc: "ទទួលយកបទពិសោធន៍ដ៏អស្ចារ្យពីប្រាង្គប្រាសាទបុរាណដ៏ល្បីល្បាញ ឆ្នេរសមុទ្រខ្សាច់សក្បុស ព្រៃភ្នំធម្មជាតិដ៏ស្រស់បំព្រង និងស្នាមញញឹមដ៏កក់ក្តៅរបស់ប្រជាជនកម្ពុជា។",
+                searchBtn: "ស្វែងរក",
+                statProvinces: "រាជធានី-ខេត្ត",
+                statTemples: "ប្រាង្គប្រាសាទបុរាណ",
+                statCoast: "ឆ្នេរសមុទ្រដ៏ស្រស់ស្អាត",
+                destSub: "គោលដៅក្នុងក្តីស្រមៃ",
+                destTitle: "តំបន់ទេសចរណ៍ពេញនិយម",
+                destDesc: "ជ្រើសរើសប្រភេទតំបន់ទេសចរណ៍ដែលលោកអ្នកចូលចិត្ត ដើម្បីស្វែងយល់ពីសម្រស់ធម្មជាតិ និងបេតិកភណ្ឌដ៏អស្ចារ្យរបស់កម្ពុជា។",
+                filterAll: "ទាំងអស់",
+                filterHistory: "ប្រវត្តិសាស្ត្រ",
+                filterBeach: "ឆ្នេរសមុទ្រ",
+                filterNature: "ធម្មជាតិ/ភ្នំ",
+                cultureSub: "អត្តសញ្ញាណជាតិខ្មែរ",
+                cultureTitle: "បទពិសោធន៍វប្បធម៌ និងម្ហូបអាហារខ្មែរ",
+                cultureDesc: "ស្វែងយល់ពីសិល្បៈរបាំបុរាណ ពិធីបុណ្យប្រពៃណីជាតិ និងរសជាតិម្ហូបអាហារខ្មែរដ៏ឈ្ងុយឆ្ងាញ់ដែលបន្សល់ទុករាប់ពាន់ឆ្នាំ។",
+                plannerSub: "រៀបចំផែនការងាយៗ",
+                plannerTitle: "គណនាតម្លៃ និងកក់គម្រោងដំណើរកម្សាន្ត",
+                plannerDesc: "ជ្រើសរើសគោលដៅ ចំនួនថ្ងៃ ចំនួនអ្នកដំណើរ និងកម្រិតស្នាក់នៅ ដើម្បីប៉ាន់ស្មានតម្លៃកញ្ចប់ទស្សនកិច្ចរបស់លោកអ្នកភ្លាមៗ។"
+            },
+            en: {
+                brandName: "Cambodia Tourism",
+                brandSub: "Kingdom of Wonder",
+                navHome: "Home",
+                navDest: "Destinations",
+                navCulture: "Culture & Cuisine",
+                navPlanner: "Trip Planner",
+                navContact: "Contact",
+                heroBadge: "Discover the Wonders of Golden Land",
+                heroTitle: "Welcome to the<br class='hidden sm:inline'><span class='text-transparent bg-clip-text bg-gradient-to-r from-khmer-goldLight via-khmer-gold to-amber-300'>Kingdom of Wonder</span>",
+                heroDesc: "Experience ancient world-famous temples, pristine white-sand beaches, lush green mountains, and the warm hospitality of the Cambodian people.",
+                searchBtn: "Search",
+                statProvinces: "Provinces & Capital",
+                statTemples: "Ancient Temples",
+                statCoast: "Scenic Coastline",
+                destSub: "Dream Destinations",
+                destTitle: "Popular Destinations",
+                destDesc: "Filter by category to explore Cambodia's breathtaking natural wonders and cultural heritage sites.",
+                filterAll: "All",
+                filterHistory: "Historical",
+                filterBeach: "Beaches",
+                filterNature: "Nature & Mountains",
+                cultureSub: "Khmer Heritage",
+                cultureTitle: "Culture & Khmer Cuisine Experience",
+                cultureDesc: "Immerse yourself in classical Apsara dance, traditional festivals, and authentic centuries-old Khmer culinary delights.",
+                plannerSub: "Easy Trip Planning",
+                plannerTitle: "Interactive Trip Planner & Booking",
+                plannerDesc: "Select your destination, duration, travelers, and accommodation tier to instantly estimate your tour package."
+            }
+        };
 
-  <script src="main.js"></script>
+        // មុខងារប្តូរភាសា
+        function toggleLanguage() {
+            currentLang = currentLang === 'km' ? 'en' : 'km';
+            document.getElementById('langLabel').textContent = currentLang === 'km' ? 'ខ្មែរ / EN' : 'EN / ខ្មែរ';
+            document.getElementById('langLabelMobile').textContent = currentLang === 'km' ? 'KH/EN' : 'EN/KH';
+            
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[currentLang][key]) {
+                    el.innerHTML = translations[currentLang][key];
+                }
+            });
 
+            showToast(
+                currentLang === 'km' ? 'បានប្តូរភាសា' : 'Language Changed',
+                currentLang === 'km' ? 'គេហទំព័រត្រូវបានបង្ហាញជាភាសាខ្មែរ។' : 'Website headings switched to English.'
+            );
+        }
+
+        // បើក/បិទម៉ឺនុយទូរស័ព្ទ
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // បង្ហាញកាតតំបន់ទេសចរណ៍
+        function renderDestinations(items) {
+            const grid = document.getElementById('destinationsGrid');
+            const noResults = document.getElementById('noResultsMsg');
+            
+            if (items.length === 0) {
+                grid.innerHTML = '';
+                noResults.classList.remove('hidden');
+                return;
+            }
+            
+            noResults.classList.add('hidden');
+            grid.innerHTML = items.map(dest => `
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-56 overflow-hidden group">
+                            <img src="${dest.image}" onerror="this.src='${dest.fallback}'" alt="${dest.title}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-khmer-navy/70 via-transparent to-transparent"></div>
+                            <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-khmer-navy/85 backdrop-blur-sm text-khmer-gold text-xs font-semibold border border-khmer-gold/30">
+                                ${dest.categoryLabel}
+                            </span>
+                            <span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-full bg-white/90 text-khmer-navy text-xs font-bold shadow">
+                                <i class="fa-solid fa-star text-amber-500 mr-1"></i>${dest.rating}
+                            </span>
+                            <div class="absolute bottom-3 left-4 text-white text-xs font-medium flex items-center">
+                                <i class="fa-solid fa-location-dot text-khmer-gold mr-1.5"></i> ${dest.province}
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-khmer-navy mb-2">${dest.title}</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed line-clamp-3">${dest.shortDesc}</p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-slate-400 block">ចាប់ពីតម្លៃ</span>
+                            <span class="text-lg font-bold text-khmer-navy">$${dest.price}<span class="text-xs font-normal text-slate-500">/ថ្ងៃ</span></span>
+                        </div>
+                        <button onclick="openModal(${dest.id})" class="px-4 py-2.5 rounded-xl bg-khmer-navy hover:bg-khmer-gold text-white hover:text-khmer-navy text-xs sm:text-sm font-semibold transition-all shadow-sm cursor-pointer">
+                            មើលព័ត៌មានលម្អិត <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ច្រោះតំបន់ទេសចរណ៍តាមប្រភេទ
+        function filterDestinations(category) {
+            // ធ្វើបច្ចុប្បន្នភាពពណ៌ប៊ូតុង
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.getAttribute('data-filter') === category) {
+                    btn.classList.remove('bg-white', 'text-khmer-navy', 'border', 'border-slate-200');
+                    btn.classList.add('bg-khmer-navy', 'text-white', 'shadow-md');
+                } else {
+                    btn.classList.add('bg-white', 'text-khmer-navy', 'border', 'border-slate-200');
+                    btn.classList.remove('bg-khmer-navy', 'text-white', 'shadow-md');
+                }
+            });
+
+            if (category === 'all') {
+                renderDestinations(destinationsData);
+            } else {
+                const filtered = destinationsData.filter(d => d.category === category);
+                renderDestinations(filtered);
+            }
+        }
+
+        // ស្វែងរកពីប្រអប់ Hero Section
+        function handleHeroSearch(e) {
+            e.preventDefault();
+            const keyword = document.getElementById('heroSearchInput').value.trim().toLowerCase();
+            const category = document.getElementById('heroCategorySelect').value;
+
+            let results = destinationsData;
+            if (category !== 'all') {
+                results = results.filter(d => d.category === category);
+            }
+            if (keyword) {
+                results = results.filter(d => 
+                    d.title.toLowerCase().includes(keyword) || 
+                    d.province.toLowerCase().includes(keyword) ||
+                    d.shortDesc.toLowerCase().includes(keyword)
+                );
+            }
+
+            // ធ្វើបច្ចុប្បន្នភាពផ្ទាំងប៊ូតុងច្រោះ
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.add('bg-white', 'text-khmer-navy', 'border', 'border-slate-200');
+                btn.classList.remove('bg-khmer-navy', 'text-white', 'shadow-md');
+                if (btn.getAttribute('data-filter') === category) {
+                    btn.classList.remove('bg-white', 'text-khmer-navy', 'border', 'border-slate-200');
+                    btn.classList.add('bg-khmer-navy', 'text-white', 'shadow-md');
+                }
+            });
+
+            renderDestinations(results);
+            document.getElementById('destinations').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function resetFilters() {
+            document.getElementById('heroSearchInput').value = '';
+            document.getElementById('heroCategorySelect').value = 'all';
+            filterDestinations('all');
+        }
+
+        // បើក Modal ព័ត៌មានលម្អិត
+        function openModal(id) {
+            const dest = destinationsData.find(d => d.id === id);
+            if (!dest) return;
+
+            document.getElementById('modalImg').src = dest.image;
+            document.getElementById('modalImg').onerror = function() { this.src = dest.fallback; };
+            document.getElementById('modalBadge').textContent = dest.categoryLabel;
+            document.getElementById('modalTitle').textContent = dest.title;
+            document.getElementById('modalProvince').textContent = dest.province;
+            document.getElementById('modalBestTime').textContent = dest.bestTime;
+            document.getElementById('modalPrice').textContent = `$${dest.price}/ថ្ងៃ`;
+            document.getElementById('modalDescription').textContent = dest.fullDesc;
+
+            const highlightsEl = document.getElementById('modalHighlights');
+            highlightsEl.innerHTML = dest.highlights.map(item => `
+                <li class="flex items-center space-x-2">
+                    <i class="fa-solid fa-circle-check text-khmer-goldDark"></i>
+                    <span>${item}</span>
+                </li>
+            `).join('');
+
+            // ភ្ជាប់ប៊ូតុងទៅកាន់ Trip Planner ដោយជ្រើសរើសខេត្តនោះស្វ័យប្រវត្តិ
+            document.getElementById('modalBookBtn').onclick = function() {
+                closeModal();
+                const select = document.getElementById('planDestination');
+                for (let i = 0; i < select.options.length; i++) {
+                    if (parseInt(select.options[i].value) === dest.price) {
+                        select.selectedIndex = i;
+                        break;
+                    }
+                }
+                calculateTrip();
+                document.getElementById('planner').scrollIntoView({ behavior: 'smooth' });
+            };
+
+            const modal = document.getElementById('destinationModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('destinationModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // បិទ Modal ពេលចុចខាងក្រៅប្រអប់
+        document.getElementById('destinationModal').addEventListener('click', function(e) {
+            if (e.target === this) closeModal();
+        });
+
+        // គណនាតម្លៃគម្រោងដំណើរកម្សាន្ត (Trip Planner Calculator)
+        function adjustGuests(delta) {
+            const input = document.getElementById('planGuests');
+            let val = parseInt(input.value) || 1;
+            val = Math.min(30, Math.max(1, val + delta));
+            input.value = val;
+            calculateTrip();
+        }
+
+        function calculateTrip() {
+            const destSelect = document.getElementById('planDestination');
+            const basePrice = parseFloat(destSelect.value);
+            const destName = destSelect.options[destSelect.selectedIndex].getAttribute('data-name');
+
+            const tierSelect = document.getElementById('planTier');
+            const tierMultiplier = parseFloat(tierSelect.value);
+            const tierName = tierSelect.options[tierSelect.selectedIndex].getAttribute('data-tier');
+
+            const days = parseInt(document.getElementById('planDays').value) || 1;
+            const guests = Math.max(1, parseInt(document.getElementById('planGuests').value) || 1);
+
+            document.getElementById('daysDisplay').textContent = days;
+            document.getElementById('guestsDisplay').textContent = guests;
+
+            // សេវាកម្មបន្ថែម (គិតតាមថ្ងៃ)
+            let dailyAddons = 0;
+            let addonNames = [];
+            if (document.getElementById('addonGuide').checked) {
+                dailyAddons += 25;
+                addonNames.push("មគ្គុទ្ទេសក៍");
+            }
+            if (document.getElementById('addonCar').checked) {
+                dailyAddons += 35;
+                addonNames.push("រថយន្តឯកជន");
+            }
+
+            const total = Math.round((basePrice * tierMultiplier * guests * days) + (dailyAddons * days));
+
+            // បង្ហាញលទ្ធផលក្នុងតារាងសង្ខេប
+            document.getElementById('summaryDest').textContent = destName;
+            document.getElementById('summaryTier').textContent = tierName;
+            document.getElementById('summaryDuration').textContent = `${days} ថ្ងៃ • ${guests} នាក់`;
+            document.getElementById('summaryAddons').textContent = addonNames.length > 0 ? addonNames.join(' និង ') : 'គ្មាន';
+            document.getElementById('totalPrice').textContent = `$${total.toLocaleString()}`;
+        }
+
+        // បញ្ជូនការកក់កញ្ចប់ទស្សនកិច្ច
+        function submitBooking(e) {
+            e.preventDefault();
+            const name = document.getElementById('bookingName').value.trim();
+            const phone = document.getElementById('bookingPhone').value.trim();
+            const dest = document.getElementById('summaryDest').textContent;
+            const total = document.getElementById('totalPrice').textContent;
+
+            showToast(
+                'ការកក់ត្រូវបានទទួលជោគជ័យ!',
+                `សូមអរគុណ ${name}! ក្រុមការងារយើងនឹងទាក់ទងទៅលេខ ${phone} ដើម្បីបញ្ជាក់កញ្ចប់ "${dest}" (${total}) ក្នុងពេលឆាប់ៗ។`
+            );
+
+            document.getElementById('bookingName').value = '';
+            document.getElementById('bookingPhone').value = '';
+        }
+
+        // បង្ហាញសារជូនដំណឹង (Toast)
+        let toastTimeout;
+        function showToast(title, message) {
+            const toast = document.getElementById('toastNotification');
+            document.getElementById('toastTitle').textContent = title;
+            document.getElementById('toastMessage').textContent = message;
+            toast.classList.remove('hidden');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 6000);
+        }
+
+        function hideToast() {
+            document.getElementById('toastNotification').classList.add('hidden');
+        }
+
+        // ចាប់ផ្តើមដំណើរការពេលបើកទំព័រ
+        window.addEventListener('DOMContentLoaded', () => {
+            renderDestinations(destinationsData);
+            calculateTrip();
+        });
+    </script>
 </body>
-
-
 </html>
